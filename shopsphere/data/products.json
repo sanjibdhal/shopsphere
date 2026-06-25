@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 1999,
+    "category": "Electronics",
+    "image": "images/products/headphones.jpg",
+    "description": "Bluetooth wireless headphones with deep bass, comfortable ear cushions, and long battery life for daily music and calls."
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 3499,
+    "category": "Electronics",
+    "image": "images/products/smartwatch.jpg",
+    "description": "Stylish smartwatch with heart-rate tracking, fitness monitoring, and smart notifications for everyday use."
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 2499,
+    "category": "Fashion",
+    "image": "images/products/shoes.jpg",
+    "description": "Lightweight and comfortable running shoes designed for daily wear, walking, gym use, and sports activities."
+  },
+  {
+    "id": 4,
+    "name": "Men's Hoodie",
+    "price": 1299,
+    "category": "Fashion",
+    "image": "images/products/hoodie.jpg",
+    "description": "Soft and comfortable casual hoodie suitable for everyday wear, travel, and cool weather."
+  },
+  {
+    "id": 5,
+    "name": "Java Programming Book",
+    "price": 699,
+    "category": "Books",
+    "image": "images/products/java-book.jpg",
+    "description": "A complete Java programming guide covering basics, OOP, collections, exception handling, and advanced concepts."
+  },
+  {
+    "id": 6,
+    "name": "Web Development Handbook",
+    "price": 799,
+    "category": "Books",
+    "image": "images/products/web-book.jpg",
+    "description": "A practical guide to HTML, CSS, JavaScript, responsive design, and building real-world web projects."
+  },
+  {
+    "id": 7,
+    "name": "Cricket Bat",
+    "price": 1599,
+    "category": "Sports",
+    "image": "images/products/cricket-bat.jpg",
+    "description": "Balanced cricket bat with strong grip and durable wood, suitable for practice matches and casual games."
+  },
+  {
+    "id": 8,
+    "name": "Gym Water Bottle",
+    "price": 399,
+    "category": "Sports",
+    "image": "images/products/water-bottle.jpg",
+    "description": "Durable reusable water bottle for gym, sports, travel, and everyday hydration needs."
+  }
+]

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSphere | Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html">ShopSphere</a>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="cart.html" class="active">Cart</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="cart-page">
+
+    <section class="page-header">
+      <h1>Your Cart</h1>
+      <p>Review the items you added to your shopping cart.</p>
+    </section>
+
+    <section class="cart-wrapper">
+      <!-- Cart items will be inserted here by JS -->
+      <div id="cartContainer"></div>
+
+      <!-- Cart summary -->
+      <div class="cart-summary">
+        <h2 id="cartTotal">Total: ₹0</h2>
+        <button id="clearCartBtn" class="btn">Clear Cart</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 ShopSphere. All rights reserved.</p>
+      <p>Everything you need, just a click away.</p>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>

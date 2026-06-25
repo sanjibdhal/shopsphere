@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSphere | Products</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <a href="index.html">ShopSphere</a>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html" class="active">Products</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="admin.html">Admin</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="products-page">
+
+    <!-- Page heading -->
+    <section class="page-header">
+      <h1>Our Products</h1>
+      <p>Explore electronics, fashion, books, sports items and more from ShopSphere.</p>
+    </section>
+
+    <!-- Search / Filter / Sort -->
+    <section class="products-controls">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Search products by name..."
+      />
+
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="Electronics">Electronics</option>
+        <option value="Fashion">Fashion</option>
+        <option value="Books">Books</option>
+        <option value="Sports">Sports</option>
+      </select>
+
+      <select id="sortPrice">
+        <option value="default">Sort by Price</option>
+        <option value="lowToHigh">Price: Low to High</option>
+        <option value="highToLow">Price: High to Low</option>
+      </select>
+    </section>
+
+    <!-- Product grid -->
+    <section>
+      <div id="productsContainer" class="products-grid"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 ShopSphere. All rights reserved.</p>
+      <p>Everything you need, just a click away.</p>
+    </div>
+  </footer>
+
+  <script src="js/products.js"></script>
+</body>
+</html>
